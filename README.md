@@ -16,5 +16,5 @@ I'm a **full-stack developer** interested in building useful, reliable web appli
 ## Let's connect
 
 Have a project or opportunity in mind? [Get in touch](mailto:tabishkhantk919@gmail.com).
-<img width="1536" height="1024" alt="certificate pdf" src="https://github.com/user-attachments/assets/45afd477-b71c-4e88-9a30-59ef9a5badd5" />
+
 
