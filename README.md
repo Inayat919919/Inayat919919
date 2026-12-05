@@ -22,11 +22,11 @@
 
 ### 📌 Featured Projects
 
-| Project | Description | Stack | Links |
+| Project | Highlights | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Personal Portfolio** | Responsive developer portfolio showcasing projects, skills, and contact details | `HTML` `CSS` `JS` | [<kbd>Code</kbd>](https://github.com/Inayat919919/portfolio-orange) [<kbd>Live</kbd>](https://personal-portfolio-i919s.netlify.app/) |
-| **Datheon Full-Stack Internship** | Full-stack web development internship projects and assignments | `JavaScript` | [<kbd>Code</kbd>](https://github.com/Inayat919919/Datheon_Full_Stack_Web_Development_Internship) |
-| **CodeAlpha Tasks** | E-Commerce Store, Social Media Platform, and Communication App | `HTML` `CSS` `JS` `Python` | [<kbd>Code</kbd>](https://github.com/Inayat919919/CodeAlpha_Tasks) |
+| 🎨 **Personal Portfolio** | Responsive developer site with project showcases, skills, and contact links | <kbd>HTML5</kbd> <kbd>CSS3</kbd> <kbd>JS</kbd> | [<kbd>🚀 Live</kbd>](https://personal-portfolio-i919s.netlify.app/) [<kbd>💻 Code</kbd>](https://github.com/Inayat919919/portfolio-orange) |
+| 💼 **Datheon Internship** | Full-stack web development deliverables and practical assignments | <kbd>JavaScript</kbd> | [<kbd>💻 Code</kbd>](https://github.com/Inayat919919/Datheon_Full_Stack_Web_Development_Internship) |
+| ⚡ **CodeAlpha Tasks** | Multi-app suite: E-Commerce Store, Social Platform & Communication App | <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JS</kbd> <kbd>Python</kbd> | [<kbd>💻 Code</kbd>](https://github.com/Inayat919919/CodeAlpha_Tasks) |
 
 ---
 
