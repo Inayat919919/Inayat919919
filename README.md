@@ -1,20 +1,19 @@
-# Hi, I'm Code Inayema 👋
+# Hi, I'm Inayat 👋
 
-I'm a **full-stack developer** interested in building useful, reliable web applications and software. I enjoy working across the development process—from shaping an idea to delivering a polished product.
+[<kbd>🌐 Portfolio</kbd>](https://personal-portfolio-i919s.netlify.app/) &nbsp; [<kbd>💼 LinkedIn</kbd>](https://www.linkedin.com/in/code-inayema919) &nbsp; [<kbd>✉️ tabishkhantk919@gmail.com</kbd>](mailto:tabishkhantk919@gmail.com)
 
-- 🌐 Portfolio: [personal-portfolio-i919s.netlify.app](https://personal-portfolio-i919s.netlify.app/)
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/code-inayema919/)
-- 📧 Email: [tabishkhantk919@gmail.com](mailto:tabishkhantk919@gmail.com)
-- 🧑‍💻 GitHub: [@Inayat919919](https://github.com/Inayat919919)
+## About Me
 
-## What I do
+I'm a **Full-Stack Web Developer** passionate about building clean, reliable, and user-friendly web applications using React, JavaScript, Python, and SQL. I enjoy turning ideas into polished products and continuously expanding my skills through hands-on projects.
 
-- Develop full-stack web applications
-- Build and improve software projects
-- Learn new tools and technologies through hands-on work
+## Tech Stack
 
-## Let's connect
+<kbd>HTML5</kbd> <kbd>CSS3</kbd> <kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>Bootstrap</kbd> <kbd>Python</kbd> <kbd>SQL</kbd> <kbd>NumPy</kbd> <kbd>Git</kbd> <kbd>GitHub</kbd>
 
-Have a project or opportunity in mind? [Get in touch](mailto:tabishkhantk919@gmail.com).
+## Featured Projects
 
-
+| Project | Description | Repository |
+| --- | --- | --- |
+| **Personal Portfolio** | Personal developer portfolio showcasing full-stack web projects, technical skills, and contact links. | [portfolio-orange](/Inayat919919/portfolio-orange) |
+| **Datheon Full-Stack Internship** | Full-stack web development internship projects and assignments. | [Datheon_Full_Stack_Web_Development_Internship](/Inayat919919/Datheon_Full_Stack_Web_Development_Internship) |
+| **CodeAlpha Tasks** | Web development internship projects: E-Commerce Store, Social Media Platform, and Communication App. | [CodeAlpha_Tasks](/Inayat919919/CodeAlpha_Tasks) |
